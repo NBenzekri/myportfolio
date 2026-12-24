@@ -23,6 +23,7 @@ export type Project = {
   id: string;
   name: string;
   url: string;
+  playStoreUrl?: string;
   tier: "featured" | "compact";
   logo: string;
   description: Localized;
