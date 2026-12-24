@@ -89,6 +89,22 @@ export default function Projects() {
             <p className="mt-2 text-sm leading-relaxed text-muted">
               {pick(project.description, locale)}
             </p>
+            {project.playStoreUrl ? (
+              <a
+                href={project.playStoreUrl}
+                target="_blank"
+                rel="noopener"
+                className="mt-3 block w-fit transition-opacity hover:opacity-85"
+              >
+                <Image
+                  src={`/images/stores/google-play-badge-${locale}.png`}
+                  alt={t("playStore")}
+                  width={403}
+                  height={120}
+                  className="h-8 w-auto"
+                />
+              </a>
+            ) : null}
             {project.stack ? (
               <p className="mt-3 font-mono text-xs leading-relaxed text-petrol">
                 {project.stack.join(" · ")}
