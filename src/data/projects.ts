@@ -36,6 +36,7 @@ export const projects: Project[] = [
     id: "truqar",
     name: "Truqar",
     url: "https://truqar.ma",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=ma.truqar.app",
     tier: "compact",
     logo: "/images/projects/truqar.png",
     description: {
